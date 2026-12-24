@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081b2b">
+  <meta name="description" content="Фанатская энциклопедия Fisch: рыбы, удочки, локации и полезные руководства.">
+  <title>Fisch Atlas — энциклопедия Fisch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Fisch Atlas — главная">
+      <span class="brand-mark">✦</span><span>FISCH<span class="brand-muted">ATLAS</span></span>
+    </a>
+    <nav class="topnav">
+      <a href="#explore">Исследовать</a><a href="#database">База данных</a><a href="#guides">Гайды</a>
+    </nav>
+    <button class="mobile-menu" id="menuBtn" aria-label="Открыть меню">☰</button>
+    <a class="top-cta" href="#database">Открыть энциклопедию <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="explore">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> ФАНАТСКАЯ ЭНЦИКЛОПЕДИЯ FISCH</div>
+        <h1>Открой для себя<br><em>глубины Fisch.</em></h1>
+        <p class="hero-text">Твой удобный справочник по рыбам, снастям, местам ловли и секретам игрового мира.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#database">Изучить базу <span>→</span></a>
+          <a class="button button-quiet" href="#guides">Читать гайды</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>01</strong><span>Рыбы и существа</span></div>
+          <div><strong>02</strong><span>Снаряжение</span></div>
+          <div><strong>03</strong><span>Мир и события</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-glow"></div>
+        <div class="fish-emoji">🐟</div>
+        <div class="float-card float-top"><span class="float-icon">⌁</span><div><b>Большой океан</b><small>Исследуй каждый уголок</small></div></div>
+        <div class="float-card float-bottom"><span class="rarity-dot"></span><div><b>Редкие находки</b><small>Собери свою коллекцию</small></div></div>
+        <div class="hero-caption">EXPLORE · CATCH · DISCOVER</div>
+      </div>
+    </section>
+
+    <section class="quick-links">
+      <a href="#database" data-jump="fish"><span class="quick-icon">🐠</span><span><b>Рыбы</b><small>Виды и редкость</small></span><i>↗</i></a>
+      <a href="#database" data-jump="rods"><span class="quick-icon">🎣</span><span><b>Удочки</b><small>Снасти и параметры</small></span><i>↗</i></a>
+      <a href="#database" data-jump="places"><span class="quick-icon">🗺️</span><span><b>Локации</b><small>Где ловить</small></span><i>↗</i></a>
+      <a href="#guides"><span class="quick-icon">📘</span><span><b>Руководства</b><small>Советы игрокам</small></span><i>↗</i></a>
+    </section>
+
+    <section class="section database-section" id="database">
+      <div class="section-heading">
+        <div><div class="eyebrow">КАТАЛОГ</div><h2>База знаний</h2><p>Быстро находи нужную информацию.</p></div>
+        <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Найти рыбу, удочку или место..." autocomplete="off"><kbd>/</kbd></div>
+      </div>
+      <div class="catalog-layout">
+        <aside class="sidebar">
+          <div class="sidebar-label">РАЗДЕЛЫ</div>
+          <button class="side-link active" data-filter="all"><span>✧</span> Обзор <small>06</small></button>
+          <button class="side-link" data-filter="fish"><span>🐟</span> Рыбы <small>03</small></button>
+          <button class="side-link" data-filter="rods"><span>🎣</span> Удочки <small>02</small></button>
+          <button class="side-link" data-filter="places"><span>🌊</span> Локации <small>01</small></button>
+          <div class="sidebar-note"><span>✦</span><b>Есть что добавить?</b><p>Пополняй справочник и помогай другим игрокам.</p><a href="https://github.com/" target="_blank" rel="noreferrer">Предложить правку ↗</a></div>
+        </aside>
+        <div class="catalog-main">
+          <div class="catalog-toolbar"><div><span class="result-count" id="resultCount">6</span> материалов</div><span class="sort-label">СОРТИРОВКА: <b>ПО УМОЛЧАНИЮ</b></span></div>
+          <div class="card-grid" id="cardGrid">
+            <article class="info-card" data-category="fish" data-search="рыба акула shark легендарная океан"><div class="card-visual visual-blue"><span class="card-tag tag-legend">ЛЕГЕНДАРНАЯ</span><span class="visual-emoji">🦈</span><span class="visual-water">01 / FISH</span></div><div class="card-content"><div class="card-type">РЫБЫ · МОРСКИЕ</div><h3>Акула</h3><p>Крупный морской хищник. Добавь сюда условия поимки и характеристики.</p><button class="details-btn" data-title="Акула" data-desc="Пример карточки рыбы. Заполни описание, редкость, приманку и подходящие условия ловли по своим игровым данным.">Подробнее <span>→</span></button></div></article>
+            <article class="info-card" data-category="fish" data-search="рыба медуза jellyfish необычная океан"><div class="card-visual visual-purple"><span class="card-tag tag-rare">РЕДКАЯ</span><span class="visual-emoji">🪼</span><span class="visual-water">02 / FISH</span></div><div class="card-content"><div class="card-type">РЫБЫ · МОРСКИЕ</div><h3>Медуза</h3><p>Полупрозрачный обитатель моря. Укажи время, погоду и наживку.</p><button class="details-btn" data-title="Медуза" data-desc="Пример карточки рыбы. Здесь можно указать биом, сезон, время суток, погоду и другие игровые условия.">Подробнее <span>→</span></button></div></article>
+            <article class="info-card" data-category="fish" data-search="рыба золотая рыбка goldfish обычная"><div class="card-visual visual-gold"><span class="card-tag tag-common">ОБЫЧНАЯ</span><span class="visual-emoji">🐠</span><span class="visual-water">03 / FISH</span></div><div class="card-content"><div class="card-type">РЫБЫ · ПРЕСНОВОДНЫЕ</div><h3>Золотая рыбка</h3><p>Небольшая рыбка для коллекции. Заполни стоимость и место ловли.</p><button class="details-btn" data-title="Золотая рыбка" data-desc="Пример карточки рыбы. Заменяй этот текст точной информацией из своей версии Fisch.">Подробнее <span>→</span></button></div></article>
+            <article class="info-card" data-category="rods" data-search="удочка starter rod начальная снасть"><div class="card-visual visual-green"><span class="card-tag tag-common">СТАРТОВАЯ</span><span class="visual-emoji">🎣</span><span class="visual-water">01 / GEAR</span></div><div class="card-content"><div class="card-type">СНАРЯЖЕНИЕ · УДОЧКИ</div><h3>Начальная удочка</h3><p>Базовая снасть для первых шагов. Добавь характеристики и цену.</p><button class="details-btn" data-title="Начальная удочка" data-desc="Пример карточки снаряжения. Укажи скорость приманки, удачу, контроль, устойчивость и способ получения.">Подробнее <span>→</span></button></div></article>
+            <article class="info-card" data-category="rods" data-search="удочка enchanted rod зачарованная"><div class="card-visual visual-cyan"><span class="card-tag tag-rare">ОСОБАЯ</span><span class="visual-emoji">✨</span><span class="visual-water">02 / GEAR</span></div><div class="card-content"><div class="card-type">СНАРЯЖЕНИЕ · УДОЧКИ</div><h3>Зачарованная удочка</h3><p>Особая снасть с уникальными свойствами. Заполни её параметры.</p><button class="details-btn" data-title="Зачарованная удочка" data-desc="Пример карточки снаряжения. Добавь реальные параметры, требования и способ получения предмета.">Подробнее <span>→</span></button></div></article>
+            <article class="info-card" data-category="places" data-search="локация океан ocean море остров"><div class="card-visual visual-night"><span class="card-tag tag-place">ЛОКАЦИЯ</span><span class="visual-emoji">🏝️</span><span class="visual-water">01 / WORLD</span></div><div class="card-content"><div class="card-type">МИР · МЕСТА</div><h3>Открытый океан</h3><p>Большая водная зона для исследования. Добавь координаты и список рыб.</p><button class="details-btn" data-title="Открытый океан" data-desc="Пример карточки локации. Укажи, как добраться, какие рыбы встречаются и какие условия здесь действуют.">Подробнее <span>→</span></button></div></article>
+          </div>
+          <div class="empty-state" id="emptyState" hidden>Ничего не найдено. Попробуй другой запрос.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section" id="guides">
+      <div class="guide-heading"><div><div class="eyebrow">НАЧНИ С ЭТОГО</div><h2>Полезные руководства</h2></div><span class="guide-count">ДЛЯ НОВИЧКОВ И НЕ ТОЛЬКО</span></div>
+      <div class="guide-grid">
+        <a class="guide-card" href="#database"><span class="guide-number">01</span><div><h3>Как начать рыбалку</h3><p>Основы ловли, снасти и первые шаги.</p></div><span class="guide-arrow">↗</span></a>
+        <a class="guide-card" href="#database"><span class="guide-number">02</span><div><h3>Как читать характеристики</h3><p>Разбираемся в параметрах удочек.</p></div><span class="guide-arrow">↗</span></a>
+        <a class="guide-card" href="#database"><span class="guide-number">03</span><div><h3>Изучение локаций</h3><p>Планируй маршрут и исследуй мир.</p></div><span class="guide-arrow">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">✦</span><span>FISCH<span class="brand-muted">ATLAS</span></span></a><span>Неофициальный фанатский проект. Не связан с разработчиками Fisch или Roblox.</span><a href="#explore">Наверх ↑</a></footer>
+
+  <div class="modal-backdrop" id="modal" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Закрыть">×</button><div class="eyebrow">ЭНЦИКЛОПЕДИЯ FISCH</div><h2 id="modalTitle"></h2><p id="modalDesc"></p><button class="button button-primary" id="modalOk">Понятно</button></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
