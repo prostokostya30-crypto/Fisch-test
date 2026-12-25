@@ -1,25 +1,25 @@
-MOOD — музыка внутри
-◉mood.
-NOW PLAYING
-◌
-МУЗЫКА · НАСТРОЕНИЕ
-ОЖИДАНИЕ
-M
-FEEL THE SOUND
-ТВОЙ ТРЕК
-Музыка меняет всё
-Звук · ритм · атмосфера
-♥
-0:00YouTube audio
-↺
-▶
-♫
-ТЕКУЩАЯ АТМОСФЕРА
-Спокойствие
-Нажми Play — фон начнёт плавно меняться вместе с музыкой.
-LET THE MUSIC
-COLOR YOUR WORLD
-01 / 01
-MOOD PLAYER
-СЛУШАЙ · ЧУВСТВУЙ · МЕНЯЙСЯ
-VISUAL MODE
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09090d">
+<title>MOOD — музыка внутри</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="grain"></div>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">◉</span>mood<span class="dot">.</span></a><div class="top-caption">NOW PLAYING <span class="live-dot"></span></div><button class="icon-btn" id="visualMode" aria-label="Сменить визуальный режим">◌</button></header>
+<main class="stage"><section class="player-card">
+<div class="card-topline"><span class="eyebrow">МУЗЫКА · НАСТРОЕНИЕ</span><span class="sound-state" id="soundState">ОЖИДАНИЕ</span></div>
+<div class="cover-wrap"><div class="cover-glow"></div><div class="cover-art"><img class="track-cover" src="https://img.youtube.com/vi/WOtTTkVuCwA/hqdefault.jpg" alt="Обложка видео"><div class="cover-orbit orbit-one"></div><div class="cover-orbit orbit-two"></div><div class="cover-center"><span class="cover-symbol">M</span><span class="cover-small">FEEL THE SOUND</span></div></div><div class="equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="track-info"><div><p class="track-label">NOW PLAYING</p><h1>Композиция из твоей ссылки</h1><p class="artist">YouTube · оригинальная запись</p></div><span class="heart">♥</span></div>
+<div class="progress-area"><div class="progress-track"><span id="progress"></span></div><div class="time-row"><span id="elapsed">0:00</span><span id="duration">YouTube audio</span></div></div>
+<div class="controls"><button class="round-control" id="restart" title="Сначала">↺</button><button class="play-button" id="play" aria-label="Воспроизвести"><span id="playIcon">▶</span></button><button class="round-control" id="mute" title="Звук">♫</button></div>
+<div class="mood-row"><div class="mood-copy"><span class="mood-label">ТЕКУЩАЯ АТМОСФЕРА</span><strong id="moodName">Спокойствие</strong></div><div class="mood-meter"><span id="moodMeter"></span></div></div>
+<p class="hint" id="hint">Нажми Play — фон начнёт плавно меняться вместе с музыкой.</p>
+<div class="captions-note"><span>СУБТИТРЫ</span><p>Плеер запрашивает русские субтитры. Они появятся, только если доступны у исходного видео; включить их можно через настройки YouTube.</p></div>
+</section><aside class="side-note"><span class="side-line"></span><p>LET THE MUSIC<br><b>COLOR YOUR WORLD</b></p><span class="side-index">01 / 01</span></aside></main>
+<footer class="bottom"><span>MOOD PLAYER</span><span class="bottom-center">СЛУШАЙ · ЧУВСТВУЙ · МЕНЯЙСЯ</span><span id="bpmLabel">VISUAL MODE</span></footer>
+<div id="youtubePlayer" aria-label="YouTube-плеер"></div><script src="script.js"></script>
+</body></html>
