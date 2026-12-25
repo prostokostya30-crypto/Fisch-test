@@ -13,21 +13,21 @@
 <main class="stage"><section class="player-card">
 <div class="card-topline"><span class="eyebrow">МУЗЫКА · НАСТРОЕНИЕ</span><span class="sound-state" id="soundState">ОЖИДАНИЕ</span></div>
 <div class="cover-wrap"><div class="cover-glow"></div><div class="cover-art"><img class="track-cover" src="https://img.youtube.com/vi/WOtTTkVuCwA/hqdefault.jpg" alt="Обложка видео"><div class="cover-orbit orbit-one"></div><div class="cover-orbit orbit-two"></div><div class="cover-center"><span class="cover-symbol">M</span><span class="cover-small">FEEL THE SOUND</span></div></div><div class="equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-<div class="track-info"><div><p class="track-label">NOW PLAYING</p><h1>Композиция из твоей ссылки</h1><p class="artist">YouTube · оригинальная запись</p></div><span class="heart">♥</span></div>
+<div class="track-info"><div><p class="track-label">NOW PLAYING</p><h1 id="trackTitle">Stranded Lullaby</h1><p class="artist" id="trackArtist">Miracle Musical · Hawaii: Part II</p></div><span class="heart">♥</span></div>
 <div class="progress-area"><div class="progress-track"><span id="progress"></span></div><input id="seekBar" class="seek-bar" type="range" min="0" max="1000" value="0" aria-label="Перемотка музыки"><div class="time-row"><span id="elapsed">0:00</span><span id="duration">YouTube audio</span></div></div>
 <div class="controls"><button class="round-control" id="restart" title="Сначала">↺</button><button class="play-button" id="play" aria-label="Воспроизвести"><span id="playIcon">▶</span></button><button class="round-control" id="mute" title="Звук">♫</button></div>
 <div class="mood-row"><div class="mood-copy"><span class="mood-label">ТЕКУЩАЯ АТМОСФЕРА</span><strong id="moodName">Спокойствие</strong></div><div class="mood-meter"><span id="moodMeter"></span></div></div>
 <p class="hint" id="hint">Нажми Play — фон начнёт плавно меняться вместе с музыкой.</p>
 <div class="captions-note"><span>СУБТИТРЫ</span><p>Плеер запрашивает русские субтитры. Они появятся, только если доступны у исходного видео; включить их можно через настройки YouTube.</p></div>
 <div class="customize-panel"><span class="panel-label">ЦВЕТ ФОНА</span><label class="color-choice">Выбрать оттенок <input id="bgColor" type="color" value="#09090d" aria-label="Цвет фона"></label><button id="resetBg" class="reset-bg" type="button">Сбросить</button></div>
-<section class="trivia-panel"><div class="trivia-heading"><span class="panel-label">TRIVIA · LULLABY MODES</span><span>HAWAII: PART II</span></div><ul class="track-list">
-<li><b>Resistant Variant</b><span>Stranded Lullaby</span></li>
-<li><b>Quickening Variant</b><span>The Mind Electric</span></li>
-<li><b>Strength Variant</b><span>Time Machine</span></li>
-<li><b>Fortuitous Variant</b><span>Black Rainbows</span></li>
-<li><b>Prismatic Sinfonia</b><span>White Ball</span></li>
-<li><b>Serene Hymn</b><span>Isle Unto Thyself</span></li>
-</ul><p class="trivia-note">Здесь собраны названия композиций, указанные в Trivia Fisch Wiki. Аудиофайлы защищены авторским правом, поэтому вместо копирования музыки добавлен список названий.</p></section>
+<section class="trivia-panel"><div class="trivia-heading"><span class="panel-label">TRIVIA · LULLABY MODES</span><span>HAWAII: PART II</span></div><ul class="track-list" id="trackList">
+<li><button class="track-pick active" data-track="0"><b>Resistant Variant</b><span>Stranded Lullaby</span><i>▶</i></button></li>
+<li><button class="track-pick" data-track="1"><b>Quickening Variant</b><span>The Mind Electric</span><i>▶</i></button></li>
+<li><button class="track-pick" data-track="2"><b>Strength Variant</b><span>Time Machine</span><i>▶</i></button></li>
+<li><button class="track-pick" data-track="3"><b>Fortuitous Variant</b><span>Black Rainbows</span><i>▶</i></button></li>
+<li><button class="track-pick" data-track="4"><b>Prismatic Sinfonia</b><span>White Ball</span><i>▶</i></button></li>
+<li><button class="track-pick" data-track="5"><b>Serene Hymn</b><span>Isle Unto Thyself</span><i>▶</i></button></li>
+</ul><p class="trivia-note">Выбирай любую композицию — она запускается через встроенный YouTube-плеер. Нажимай Play, чтобы слушать, и двигай ползунок для перемотки.</p></section>
 </section><aside class="side-note"><span class="side-line"></span><p>LET THE MUSIC<br><b>COLOR YOUR WORLD</b></p><span class="side-index">01 / 01</span></aside></main>
 <footer class="bottom"><span>MOOD PLAYER</span><span class="bottom-center">СЛУШАЙ · ЧУВСТВУЙ · МЕНЯЙСЯ</span><span id="bpmLabel">VISUAL MODE</span></footer>
 <div id="youtubePlayer" aria-label="YouTube-плеер"></div><script src="script.js"></script>
