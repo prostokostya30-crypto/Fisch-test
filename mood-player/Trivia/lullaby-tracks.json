@@ -1,14 +1,37 @@
 {
   "collection": "Hawaii: Part II",
   "artist": "Miracle Musical",
-  "source": "Fisch Wiki — Lullaby / Trivia",
+  "source": "Official YouTube audio releases; track/mode mapping from Fisch Wiki Lullaby Trivia",
   "tracks": [
-    {"mode":"Resistant Variant","title":"Stranded Lullaby"},
-    {"mode":"Quickening Variant","title":"The Mind Electric"},
-    {"mode":"Strength Variant","title":"Time Machine"},
-    {"mode":"Fortuitous Variant","title":"Black Rainbows"},
-    {"mode":"Prismatic Sinfonia","title":"White Ball"},
-    {"mode":"Serene Hymn","title":"Isle Unto Thyself"}
-  ],
-  "note": "Track names only; audio is not bundled."
+    {
+      "mode": "Resistant Variant",
+      "title": "Stranded Lullaby",
+      "youtubeId": "WOtTTkVuCwA"
+    },
+    {
+      "mode": "Quickening Variant",
+      "title": "The Mind Electric",
+      "youtubeId": "0vfZjdK8Ktw"
+    },
+    {
+      "mode": "Strength Variant",
+      "title": "Time Machine",
+      "youtubeId": "88SbyHCOneM"
+    },
+    {
+      "mode": "Fortuitous Variant",
+      "title": "Black Rainbows",
+      "youtubeId": "u8kVTxAX-aI"
+    },
+    {
+      "mode": "Prismatic Sinfonia",
+      "title": "White Ball",
+      "youtubeId": "bnUZ8HcPKsA"
+    },
+    {
+      "mode": "Serene Hymn",
+      "title": "Isle Unto Thyself",
+      "youtubeId": "uQnz55oYEA4"
+    }
+  ]
 }
