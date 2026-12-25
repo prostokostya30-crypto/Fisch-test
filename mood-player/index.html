@@ -2,35 +2,50 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101020"><title>MOOD COMICS — Lullaby player</title>
+<meta name="theme-color" content="#090b12"><title>NOCTURNE — Miracle Musical Player</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="bg-orb orb-one"></div><div class="bg-orb orb-two"></div><div class="halftone"></div>
-<header class="topbar"><a class="logo" href="#">MOOD<span>!</span></a><div class="top-tag">SOUNDTRACK UNIVERSE <i></i></div><span class="issue">ISSUE № 01</span></header>
-<main>
-<section class="intro">
-  <div class="burst">TURN<br>IT<br>UP!</div>
-  <div><p class="kicker">MIRACLE MUSICAL PRESENTS</p><h1>ТВОЯ МУЗЫКА.<br><em>ТВОЯ ВСЕЛЕННАЯ.</em></h1><p class="intro-copy">Шесть треков. Шесть историй. Выбери свою главу и погрузись в звук.</p></div>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="grain"></div>
+<div class="app-shell">
+<aside class="sidebar">
+  <a class="brand" href="#"><span class="brand-mark">N</span><span>NOCTURNE<small>MUSIC EXPERIENCE</small></span></a>
+  <div class="side-label">LIBRARY</div>
+  <a class="nav-link active" href="#collection"><span>▤</span> Коллекция</a>
+  <a class="nav-link" href="#player"><span>◉</span> Сейчас играет</a>
+  <div class="sidebar-bottom"><div class="side-line"></div><span class="tiny-note">A SMALL UNIVERSE<br>MADE OF SOUND</span><span class="side-star">✳</span></div>
+</aside>
+<main class="main-content">
+<header class="mobile-head"><a class="brand" href="#"><span class="brand-mark">N</span><span>NOCTURNE<small>MUSIC EXPERIENCE</small></span></a><span class="live-dot">● ONLINE</span></header>
+<section class="hero" id="collection">
+  <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> FEATURED COLLECTION <span class="eyebrow-number">№ 001</span></div>
+  <p class="overline">MIRACLE MUSICAL · HAWAII: PART II</p>
+  <h1>Music for<br><em>another world.</em></h1>
+  <p class="hero-description">Шесть необычных историй, собранных в одной музыкальной коллекции. Выбери трек и отправляйся в собственное путешествие.</p>
+  <a class="jump-link" href="#tracks">ОТКРЫТЬ КОЛЛЕКЦИЮ <span>↘</span></a></div>
+  <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="planet"><div class="planet-shine"></div></div><div class="orbit-dot"></div><div class="art-caption">SIDE A<br>THE JOURNEY</div><div class="art-index">01 — 06</div></div>
 </section>
-<section class="comic-heading"><span>CHOOSE YOUR CHAPTER</span><b>♫</b><span>6 TRACKS / ONE ALBUM</span></section>
-<section class="comic-grid" id="trackList" aria-label="Список композиций">
-<button class="comic-panel panel-1 active" data-track="0"><span class="panel-number">01</span><span class="panel-sticker">START HERE</span><span class="panel-art art-moon">☾</span><span class="panel-mode">RESISTANT VARIANT</span><strong>Stranded<br>Lullaby</strong><span class="panel-bottom">MIRACLE MUSICAL <i>▶</i></span></button>
-<button class="comic-panel panel-2" data-track="1"><span class="panel-number">02</span><span class="panel-sticker">MIND BENDER</span><span class="panel-art art-eye">◉</span><span class="panel-mode">QUICKENING VARIANT</span><strong>The Mind<br>Electric</strong><span class="panel-bottom">MIRACLE MUSICAL <i>▶</i></span></button>
-<button class="comic-panel panel-3" data-track="2"><span class="panel-number">03</span><span class="panel-sticker">TIME TRAVEL</span><span class="panel-art art-clock">◷</span><span class="panel-mode">STRENGTH VARIANT</span><strong>Time<br>Machine</strong><span class="panel-bottom">MIRACLE MUSICAL <i>▶</i></span></button>
-<button class="comic-panel panel-4" data-track="3"><span class="panel-number">04</span><span class="panel-sticker">COLOR BLAST</span><span class="panel-art art-star">✳</span><span class="panel-mode">FORTUITOUS VARIANT</span><strong>Black<br>Rainbows</strong><span class="panel-bottom">MIRACLE MUSICAL <i>▶</i></span></button>
-<button class="comic-panel panel-5" data-track="4"><span class="panel-number">05</span><span class="panel-sticker">DREAMSCAPE</span><span class="panel-art art-ball">◌</span><span class="panel-mode">PRISMATIC SINFONIA</span><strong>White<br>Ball</strong><span class="panel-bottom">MIRACLE MUSICAL <i>▶</i></span></button>
-<button class="comic-panel panel-6" data-track="5"><span class="panel-number">06</span><span class="panel-sticker">FINAL CHAPTER</span><span class="panel-art art-sun">☼</span><span class="panel-mode">SERENE HYMN</span><strong>Isle Unto<br>Thyself</strong><span class="panel-bottom">MIRACLE MUSICAL <i>▶</i></span></button>
+<section class="collection-section" id="tracks">
+  <div class="section-head"><div><div class="eyebrow">THE PLAYLIST</div><h2>Твоя коллекция<span class="muted-dot">.</span></h2></div><div class="track-count"><strong>06</strong><span>TRACKS<br>AVAILABLE</span></div></div>
+  <div class="track-table" id="trackList">
+    <button class="track-row selected" data-track="0"><span class="track-no">01</span><span class="track-symbol symbol-1">☾</span><span class="track-info"><strong>Stranded Lullaby</strong><small>RESISTANT VARIANT</small></span><span class="track-length">01</span><span class="row-play">▶</span></button>
+    <button class="track-row" data-track="1"><span class="track-no">02</span><span class="track-symbol symbol-2">◉</span><span class="track-info"><strong>The Mind Electric</strong><small>QUICKENING VARIANT</small></span><span class="track-length">02</span><span class="row-play">▶</span></button>
+    <button class="track-row" data-track="2"><span class="track-no">03</span><span class="track-symbol symbol-3">◷</span><span class="track-info"><strong>Time Machine</strong><small>STRENGTH VARIANT</small></span><span class="track-length">03</span><span class="row-play">▶</span></button>
+    <button class="track-row" data-track="3"><span class="track-no">04</span><span class="track-symbol symbol-4">✳</span><span class="track-info"><strong>Black Rainbows</strong><small>FORTUITOUS VARIANT</small></span><span class="track-length">04</span><span class="row-play">▶</span></button>
+    <button class="track-row" data-track="4"><span class="track-no">05</span><span class="track-symbol symbol-5">◌</span><span class="track-info"><strong>White Ball</strong><small>PRISMATIC SINFONIA</small></span><span class="track-length">05</span><span class="row-play">▶</span></button>
+    <button class="track-row" data-track="5"><span class="track-no">06</span><span class="track-symbol symbol-6">☼</span><span class="track-info"><strong>Isle Unto Thyself</strong><small>SERENE HYMN</small></span><span class="track-length">06</span><span class="row-play">▶</span></button>
+  </div>
 </section>
-<section class="now-playing">
-<div class="now-label"><span class="pulse-dot"></span> NOW PLAYING</div>
-<div class="now-main"><div><p id="trackMode">RESISTANT VARIANT</p><h2 id="trackTitle">Stranded Lullaby</h2><span id="trackArtist">Miracle Musical · Hawaii: Part II</span></div><div class="sound-badge">♫</div></div>
-<div class="progress-wrap"><input id="seekBar" type="range" min="0" max="1000" value="0" aria-label="Перемотка"><div class="time"><span id="elapsed">0:00</span><span id="duration">Выбери трек и нажми Play</span></div></div>
-<div class="player-controls"><button id="restart" aria-label="С начала">↺</button><button id="play" class="main-play" aria-label="Воспроизвести"><span id="playIcon">▶</span></button><button id="mute" aria-label="Звук">♫</button></div>
-<p class="player-hint" id="hint">Нажми на любую комикс-панель, чтобы выбрать композицию.</p>
+<section class="player-card" id="player">
+  <div class="player-top"><div class="eyebrow"><span class="playing-indicator"></span> NOW PLAYING</div><span class="player-album">HAWAII: PART II</span></div>
+  <div class="player-center"><div class="mini-art" id="miniArt"><span>☾</span></div><div class="playing-meta"><small id="trackMode">RESISTANT VARIANT</small><h3 id="trackTitle">Stranded Lullaby</h3><p>Miracle Musical</p></div><div class="equalizer" id="equalizer"><i></i><i></i><i></i><i></i><i></i></div></div>
+  <div class="timeline"><input id="seekBar" type="range" min="0" max="1000" value="0" aria-label="Перемотка композиции"><div class="time-labels"><span id="elapsed">0:00</span><span id="duration">Выбери композицию</span></div></div>
+  <div class="controls"><button id="restart" class="sub-control" aria-label="С начала">↺</button><button id="play" class="play-button" aria-label="Воспроизвести"><span id="playIcon">▶</span></button><button id="mute" class="sub-control" aria-label="Звук">♫</button></div>
+  <p class="player-hint" id="hint">Выбери трек из коллекции и нажми Play.</p>
 </section>
-<footer><span>MOOD! COMIC PLAYER</span><span>HAWAII: PART II · MIRACLE MUSICAL</span><span>END OF ISSUE ★</span></footer>
-</main>
-<div id="youtubePlayer" title="YouTube audio player"></div>
-<script src="script.js"></script>
+<footer><span>NOCTURNE © 2026</span><span>DESIGNED FOR THE IN-BETWEEN</span><span>✦</span></footer>
+</main></div>
+<div id="youtubePlayer" aria-hidden="true"></div><script src="script.js"></script>
 </body></html>
